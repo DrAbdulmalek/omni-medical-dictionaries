@@ -1,0 +1,228 @@
+{
+ "generated": "2026-12-03",
+ "tool": "scripts/unify_dictionaries.py",
+ "max_term_len": 120,
+ "normalization": "أحرف صغيرة + طيّ المسافات الزائدة؛ تجاهل >120 حرفًا",
+ "dedup_rule": "بالمصطلح الموحّد — الأولوية لترتيب MANIFEST (الأول يفوز)",
+ "sources_included": [
+  {
+   "id": "amg_final",
+   "repo": "arabic-medical-glossary",
+   "path": "arabic-medical-glossary/final_medical_glossary.json",
+   "format": "JSON",
+   "license": "MIT",
+   "origin_sha": "71fc185c8651e740b3aec86851e2304efc742561",
+   "entries_read": 10390,
+   "skipped_long": 4,
+   "skipped_empty": 0,
+   "unique_contributed": 9826
+  },
+  {
+   "id": "suite_medical",
+   "repo": "omni-medical-suite",
+   "path": "omni-medical-suite/medical_dictionary.json",
+   "format": "JSON",
+   "license": "MIT",
+   "origin_sha": "85495c2f8f19",
+   "entries_read": 472,
+   "skipped_long": 0,
+   "skipped_empty": 0,
+   "unique_contributed": 433
+  },
+  {
+   "id": "suite_ortho",
+   "repo": "omni-medical-suite",
+   "path": "omni-medical-suite/ortho_lexicon.json",
+   "format": "JSON",
+   "license": "MIT",
+   "origin_sha": "85495c2f8f19",
+   "entries_read": 416,
+   "skipped_long": 0,
+   "skipped_empty": 0,
+   "unique_contributed": 319
+  },
+  {
+   "id": "amg_phrases",
+   "repo": "arabic-medical-glossary",
+   "path": "arabic-medical-glossary/medicalterms_en.txt",
+   "format": "TXT",
+   "license": "MIT",
+   "origin_sha": "71fc185c8651e740b3aec86851e2304efc742561",
+   "entries_read": 98119,
+   "skipped_long": 0,
+   "skipped_empty": 0,
+   "unique_contributed": 95695
+  }
+ ],
+ "excluded_sources": [
+  {
+   "repo": "dictionaries-csv",
+   "path": "(كامل — 55 ملف بيانات، 667,944 مدخلًا خامًا)",
+   "reason": "مشتقة MDX/StarDict/Babylon/dicthtml — قواميس تجارية محوّلة؛ أي مدخل مقيّد يبقى خارج المستودع العام ويُفهرس في قاعدة خاصة فقط"
+  },
+  {
+   "repo": "omni-medical-suite_dict",
+   "path": "(كامل — 470,433 فريدًا)",
+   "reason": "ترخيص مخصص «Omni Medical Suite Dictionary» مقيّد — مستودع خاص"
+  },
+  {
+   "repo": "glossary-hub",
+   "path": "(كامل — 4,463,458 وحدة خام)",
+   "reason": "بلا ترخيص نهائيًا + مصادر محمية داخل TMX (مثل AANA) + مجالات غير طبية"
+  },
+  {
+   "repo": "glossary-collector",
+   "path": "(بلا بيانات مرفوعة)",
+   "reason": "All rights reserved — جامع تيليجرام بلا بيانات متتبعة"
+  },
+  {
+   "repo": "glossary-api",
+   "path": "(بلا بيانات مرفوعة)",
+   "reason": "كود REST فقط — لا يساهم بمدخلات"
+  },
+  {
+   "repo": "omni-medical-suite",
+   "path": "medical_dictionary.json#خرائط التصحيح",
+   "reason": "arabic/english_corrections وregex_corrections وcritical_patterns وarabic_ocr_error_patterns وprotected_terms ومراجع التصنيف (Gustillo/AO/Enking) — إعدادات تصحيح OCR وليست قاموس مصطلحات"
+  },
+  {
+   "repo": "omni-medical-suite",
+   "path": "correction_dict_seed.json / arabic_fixes.json / medical_terms.json / learning_database.json / medical_doc_training.jsonl",
+   "reason": "خرائط تصحيح إملائي OCR وبيانات تدريب — ليست قاموس مصطلحات"
+  },
+  {
+   "repo": "arabic-medical-glossary",
+   "path": "all_pairs.jsonl وfinal_medical_glossary.csv وcleaned/*",
+   "reason": "نفس محتوى final_medical_glossary.json بصيغ أخرى أو وسائط مُسقطة — تجنب تكرار الصيغ داخل المصدر نفسه"
+  }
+ ],
+ "verification": {
+  "sum_valid_included_entries": 109393,
+  "duplicates_removed": 3120,
+  "final_count": 106273,
+  "equation": "109393 - 3120 = 106273",
+  "equation_ok": true,
+  "duplicate_rate_pct": 2.85
+ },
+ "samples": {
+  "removed_duplicates_sample": [
+   {
+    "normalized": "gout",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "kyphosis",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "bone scan",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "fluoroscopy",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "fibrinogen",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "albumin",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "asepsis",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "flucloxacillin",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "benzylpenicillin",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   },
+   {
+    "normalized": "chloramphenicol",
+    "kept_source": "arabic-medical-glossary/final_medical_glossary.json",
+    "removed_from": "omni-medical-suite/medical_dictionary.json"
+   }
+  ],
+  "unique_entries_first10": [
+   {
+    "term": "INDICATIONS",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "الاستطبابات"
+   },
+   {
+    "term": "DOSAGE AND ADMINISTRATION",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "الجرعة وطريقة الاستعمال"
+   },
+   {
+    "term": "DRUG INTERACTIONS",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "التداخلات الدوائية"
+   },
+   {
+    "term": "WARNINGS",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "التحذيرات"
+   },
+   {
+    "term": "PRECAUTIONS",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "الاحتياطات"
+   },
+   {
+    "term": "Packaging: 2 blisters, each contains 10 tablets/carton box.",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "أقراص"
+   },
+   {
+    "term": "ABESTOL (Tablets)",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "أقراص"
+   },
+   {
+    "term": "Mechanism of Action",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "آلية التأثير"
+   },
+   {
+    "term": "Contraindications",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "مضادات الاستطبابات"
+   },
+   {
+    "term": "Overdosage",
+    "lang": "EN",
+    "source": "arabic-medical-glossary/final_medical_glossary.json",
+    "definition": "فرط الجرعة"
+   }
+  ]
+ },
+ "db": {
+  "path": "data/medical_terms.db",
+  "table": "terms",
+  "rows": 106273
+ }
+}
