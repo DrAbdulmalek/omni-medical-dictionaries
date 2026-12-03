@@ -1,0 +1,14 @@
+repo,path,format,status,license,entries_read,skipped_long,skipped_empty,unique_contributed,note
+arabic-medical-glossary,arabic-medical-glossary/final_medical_glossary.json,JSON,included,MIT,10390,4,0,9826,
+omni-medical-suite,omni-medical-suite/medical_dictionary.json,JSON,included,MIT,472,0,0,433,
+omni-medical-suite,omni-medical-suite/ortho_lexicon.json,JSON,included,MIT,416,0,0,319,
+arabic-medical-glossary,arabic-medical-glossary/medicalterms_en.txt,TXT,included,MIT,98119,0,0,95695,
+dictionaries-csv,"(كامل — 55 ملف بيانات، 667,944 مدخلًا خامًا)",,excluded,,,,,,مشتقة MDX/StarDict/Babylon/dicthtml — قواميس تجارية محوّلة؛ أي مدخل مقيّد يبقى خارج المستودع العام ويُفهرس في قاعدة خاصة فقط
+omni-medical-suite_dict,"(كامل — 470,433 فريدًا)",,excluded,,,,,,ترخيص مخصص «Omni Medical Suite Dictionary» مقيّد — مستودع خاص
+glossary-hub,"(كامل — 4,463,458 وحدة خام)",,excluded,,,,,,بلا ترخيص نهائيًا + مصادر محمية داخل TMX (مثل AANA) + مجالات غير طبية
+glossary-collector,(بلا بيانات مرفوعة),,excluded,,,,,,All rights reserved — جامع تيليجرام بلا بيانات متتبعة
+glossary-api,(بلا بيانات مرفوعة),,excluded,,,,,,كود REST فقط — لا يساهم بمدخلات
+omni-medical-suite,medical_dictionary.json#خرائط التصحيح,,excluded,,,,,,arabic/english_corrections وregex_corrections وcritical_patterns وarabic_ocr_error_patterns وprotected_terms ومراجع التصنيف (Gustillo/AO/Enking) — إعدادات تصحيح OCR وليست قاموس مصطلحات
+omni-medical-suite,correction_dict_seed.json / arabic_fixes.json / medical_terms.json / learning_database.json / medical_doc_training.jsonl,,excluded,,,,,,خرائط تصحيح إملائي OCR وبيانات تدريب — ليست قاموس مصطلحات
+arabic-medical-glossary,all_pairs.jsonl وfinal_medical_glossary.csv وcleaned/*,,excluded,,,,,,نفس محتوى final_medical_glossary.json بصيغ أخرى أو وسائط مُسقطة — تجنب تكرار الصيغ داخل المصدر نفسه
+TOTAL,,,,,112517,4,0,106273,دخلات صالحة=109393؛ مكرر محذوف=3120؛ نسبة المكرر=2.85%؛ المعادلة: 109393 - 3120 = 106273 ✓

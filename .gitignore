@@ -23,3 +23,5 @@ training_data/
 .idea/
 .vscode/
 .env
+# قاعدة التوحيد (المرحلة 2): القاعدة المبنية تُتتبع رغم نمط *.db العام
+!data/medical_terms.db
