@@ -6,7 +6,7 @@
 # --- Core ---
 gradio>=4.0.0
 numpy>=1.24.0
-Pillow>=10.0.0
+Pillow>=13.0.0
 opencv-python-headless>=5.1.0.95
 
 # --- OCR & Rotation Detection ---
