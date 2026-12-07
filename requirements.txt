@@ -12,7 +12,7 @@ opencv-python-headless>=5.1.0.95
 
 # --- OCR ---
 pytesseract>=0.3.10
-easyocr>=1.7.0
+easyocr>=1.7.2
 paddleocr>=2.7.0
 paddlepaddle>=2.5.0
 
