@@ -13,7 +13,7 @@ opencv-python-headless>=5.1.0.95
 # --- OCR ---
 pytesseract>=0.3.10
 easyocr>=1.7.0
-paddleocr>=2.7.0
+paddleocr>=3.8.0
 paddlepaddle>=2.5.0
 
 # --- PDF Support ---
